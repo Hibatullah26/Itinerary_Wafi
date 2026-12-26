@@ -2,8 +2,8 @@
 
 Aplikasi itinerary perjalanan yang bisa dibuka tanpa internet.
 
-- `site/` berisi aplikasinya. Folder ini yang ditayangkan Netlify.
-- `netlify.toml` berisi pengaturan Netlify, jadi tidak ada yang perlu diisi manual.
-- Setiap perubahan di branch `main` otomatis tayang. Biarkan `__VERSI__` di `site/sw.js`; Netlify mengisinya sendiri.
+- `docs/` berisi aplikasinya. Folder ini yang ditayangkan GitHub Pages (branch `main`).
+- `netlify.toml` hanya dipakai kalau kelak ditayangkan lewat Netlify.
+- Setiap perubahan di branch `main` otomatis tayang. Kalau isi `docs/` berubah, ganti juga kode versi di baris pertama `docs/sw.js` agar aplikasi di HP ikut memperbarui.
 
 Data itinerary tersimpan di HP masing-masing, tidak di repo ini.

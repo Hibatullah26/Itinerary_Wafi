@@ -1,4 +1,2 @@
 [build]
-  publish = "site"
-  # Menandai tiap versi agar aplikasi di HP tahu ada pembaruan.
-  command = 'sed -i "s/__VERSI__/$COMMIT_REF/" site/sw.js'
+  publish = "docs"
